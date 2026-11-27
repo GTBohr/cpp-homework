@@ -55,6 +55,17 @@
 | `class4/class4_practice7.cpp` | `const char*` 遍历字符串，统计非空格字符 |
 | `class4/class4_practice8.cpp` | 递归：斐波那契数列与字符串反转 |
 
+### 第五次课（继承与派生）
+
+| 文件 | 内容 |
+|---|---|
+| `class5/class5_practice1.cpp` | 基类构造函数默认参数，派生类输出 a、b |
+| `class5/class5_practice2.cpp` | 空基类派生的默认构造 |
+| `class5/class5_practice3.cpp` | 派生类构造函数给基类 protected 成员赋值 |
+| `class5/class5_practice4.cpp` | 多继承：A、B、C 的构造与析构顺序 |
+| `class5/class5_practice5.cpp` | 继承：矩形与圆求面积 |
+| `class5/class5_practice6.cpp` | 基类指针与派生类指针调用同名函数 |
+
 ## 编译与运行
 
 ```bash
