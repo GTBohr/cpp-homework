@@ -66,6 +66,14 @@
 | `class5/class5_practice5.cpp` | 继承：矩形与圆求面积 |
 | `class5/class5_practice6.cpp` | 基类指针与派生类指针调用同名函数 |
 
+### 第六次课（虚函数与运算符重载）
+
+| 文件 | 内容 |
+|---|---|
+| `class6/class6_practice3.cpp` | 银行账户模拟：日期类、累加器、抽象基类 Account 与储蓄 / 信用账户 |
+| `class6/class6_practice4.cpp` | 抽象基类 Shape：虚函数求面积与周长 |
+| `class6/class6_practice5.cpp` | 运算符重载 `++` / `--` 的前置与后置版本 |
+
 ## 编译与运行
 
 ```bash
