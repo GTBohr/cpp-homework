@@ -70,6 +70,8 @@
 
 | 文件 | 内容 |
 |---|---|
+| `class6/class6_practice1.cpp` | 虚函数与多态：`Animal` 基类，`Dog` / `Cat` 重写 `speak` |
+| `class6/class6_practice2.cpp` | 抽象类与函数对象：用梯形法求定积分 |
 | `class6/class6_practice3.cpp` | 银行账户模拟：日期类、累加器、抽象基类 Account 与储蓄 / 信用账户 |
 | `class6/class6_practice4.cpp` | 抽象基类 Shape：虚函数求面积与周长 |
 | `class6/class6_practice5.cpp` | 运算符重载 `++` / `--` 的前置与后置版本 |
